@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="LifeOps.Application/LifeOps.Application.csproj" />
+  <Project Path="LifeOps.Domain/LifeOps.Domain.csproj" />
+  <Project Path="LifeOps.Infrastructure/LifeOps.Infrastructure.csproj" />
+  <Project Path="LifeOps.Projections/LifeOps.Projections.csproj" />
+  <Project Path="LifeOps.Worker/LifeOps.Worker.csproj" />
+</Solution>
